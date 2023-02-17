@@ -3,9 +3,7 @@ Permissions are an essential aspect of managing a server, allowing you to contro
 ## Being OP and using LuckPerms
 Please note that the LuckPerms permission plugin overrides normal Bukkit behavior by default, which can cause compatibility issues if it's not configured correctly. If you're having permission issues while being an OP and you're using LuckPerms, you may need to adjust the configuration to ensure that it works correctly.
 
-Specifically, you may need to set `apply-default-negated-permissions-before-wildcards` to `true` in the LuckPerms config.
-
-Alternatively, you can de-op to avoid these compatibility issues.
+Specifically, you may need to set `apply-default-negated-permissions-before-wildcards` to `true` in the LuckPerms config. Alternatively, you can de-op to avoid these compatibility issues.
 
 ## The default permission
 Permission Node: `horsetpwithme.default`
