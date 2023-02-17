@@ -6,7 +6,7 @@ Permission Node: `horsetpwithme.default`
 **Every player has access to this permission node by default.**
 
 The **default permission** grants players basic access to the plugin's features without any additional configuration. It is designed to work 'out of the box' and is suitable for a standard survival server. By granting the **default permission**, players will automatically have access to following permissions:
-* `horsetpwithme.teleport.vanilla`
+* [[`horsetpwithme.teleport.vanilla`|teleport-vanilla]]
 * `horsetpwithme.require_tamed`
 * `horsetpwithme.require_saddle`
 * `horsetpwithme.require_adult`
@@ -30,8 +30,11 @@ The **teleport.vanilla** permission enables players to teleport any rideable ent
 * `horsetpwithme.teleport.minecart_command`
 * `horsetpwithme.teleport.minecart_furnace`
 * `horsetpwithme.teleport.minecart_hopper`
-* `horsetpwithme.teleport.minecart_mob_spawn`
+* `horsetpwithme.teleport.minecart_mob_spawner`
 * `horsetpwithme.teleport.minecart_tnt`
 * `horsetpwithme.teleport.pig`
 * `horsetpwithme.teleport.strider`
 * `horsetpwithme.teleport.trader_llama`
+
+## Teleport Wildcard
+Permission Node: `horsetpwithme.teleport.*`
