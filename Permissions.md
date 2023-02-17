@@ -53,7 +53,11 @@ Permission Node: `horsetpwithme.teleport.<entity_type>`
 In addition to the wildcard permissions [[horsetpwithme.teleport.vanilla|Permissions#teleport-vanilla]] and [[horsetpwithme.teleport.*|Permissions#teleport-wildcard]], this permission allows players to teleport specific types of entities. To use this permission, replace `<entity_type>` with the name of the entity you want to allow players to teleport. 
 
 For example, `horsetpwithme.teleport.pig` would allow players to teleport pigs. Any valid entity type can be used with this permission. The complete list of available permissions may vary. For reference, here is every available permission in 1.19.3:
-* `horsetpwithme.teleport.boat`
+
+<details>
+  <summary>All 1.19.3 Teleport Permissions</summary>
+  
+  * `horsetpwithme.teleport.boat`
 * `horsetpwithme.teleport.donkey`
 * `horsetpwithme.teleport.chest_boat`
 * `horsetpwithme.teleport.horse`
@@ -164,3 +168,5 @@ For example, `horsetpwithme.teleport.pig` would allow players to teleport pigs. 
 * `horsetpwithme.teleport.zombie`
 * `horsetpwithme.teleport.zombie_villager`
 * `horsetpwithme.teleport.zombified_piglin`
+
+</details>
