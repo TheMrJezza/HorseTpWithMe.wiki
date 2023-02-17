@@ -48,3 +48,8 @@ Permission Node: `horsetpwithme.teleport.*`
 The teleport wildcard permission enables players to teleport any entity in the game, making it a powerful tool for movement and exploration. Please note that this permission is only available on Spigot or a Spigot fork. By granting this permission, players will automatically have access to [[horsetpwithme.teleport.vanilla|Permissions#teleport-vanilla]], which allows teleportation of any rideable entity available in a vanilla Minecraft server. Additionally, this permission grants access to every [[entity-specific teleport permission|Permissions#teleport-specific-entity]] that is not covered by [[horsetpwithme.teleport.vanilla|Permissions#teleport-vanilla]]. Use this permission with caution, as it may disrupt the balance of gameplay and cause unintended consequences. _Teleporting the Ender Dragon comes to mind..._
 
 ## Teleport Specific Entity
+Permission Node: `horsetpwithme.teleport.<entity_type>`
+
+In addition to the wildcard permissions [[horsetpwithme.teleport.vanilla|Permissions#teleport-vanilla]] and [[horsetpwithme.teleport.*|Permissions#teleport-wildcard]], the `horsetpwithme.teleport.<entity_type>` permission allows players to teleport specific types of entities. To use this permission, replace `<entity_type>` with the name of the entity you want to allow players to teleport. 
+
+For example, `horsetpwithme.teleport.pig` would allow players to teleport pigs. Any valid entity type can be used with this permission.
