@@ -5,7 +5,7 @@ Permission Node: `horsetpwithme.default`
 
 **Every player has access to this permission node by default.**
 
-The default permission grants players basic access to the plugin's features without any additional configuration. It is designed to work 'out of the box' and is suitable for a standard survival server. By granting the default permission, players will automatically have access to following permissions:
+The **default permission** grants players basic access to the plugin's features without any additional configuration. It is designed to work 'out of the box' and is suitable for a standard survival server. By granting the **default permission**, players will automatically have access to following permissions:
 * `horsetpwithme.teleport.vanilla`
 * `horsetpwithme.require_tamed`
 * `horsetpwithme.require_saddle`
@@ -16,7 +16,7 @@ The default permission grants players basic access to the plugin's features with
 ## Teleport Vanilla
 Permission Node: `horsetpwithme.teleport.vanilla`
 
-The teleport.vanilla permission enables players to teleport any rideable entity, such as boats, minecarts, or horses, that are available in a vanilla Minecraft server. By granting the teleport.vanilla permission, players will automatically have access to following permissions (1.19.3):
+The **teleport.vanilla** permission enables players to teleport any rideable entity, such as boats, minecarts, or horses, that are available in a vanilla Minecraft server. By granting the **teleport.vanilla** permission, players will automatically have access to following permissions (1.19.3):
 * `horsetpwithme.teleport.boat`
 * `horsetpwithme.teleport.donkey`
 * `horsetpwithme.teleport.chest_boat`
