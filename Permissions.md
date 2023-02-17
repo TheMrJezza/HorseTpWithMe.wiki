@@ -12,3 +12,26 @@ The default permission grants players basic access to the plugin's features with
 * `horsetpwithme.require_adult`
 * `horsetpwithme.command.taptoggle`
 * `horsetpwithme.match_vehicle_teleports`
+
+## Teleport Vanilla
+Permission Node: `horsetpwithme.teleport.vanilla`
+
+The teleport.vanilla permission enables players to teleport any rideable entity, such as boats, minecarts, or horses, that are available in a vanilla Minecraft server. By granting the teleport.vanilla permission, players will automatically have access to following permissions (1.19.3):
+* horsetpwithme.teleport.boat
+* horsetpwithme.teleport.donkey
+* horsetpwithme.teleport.chest_boat
+* horsetpwithme.teleport.horse
+* horsetpwithme.teleport.skeleton_horse
+* horsetpwithme.teleport.zombie_horse
+* horsetpwithme.teleport.mule
+* horsetpwithme.teleport.llama
+* horsetpwithme.teleport.minecart
+* horsetpwithme.teleport.minecart_chest
+* horsetpwithme.teleport.minecart_command
+* horsetpwithme.teleport.minecart_furnace
+* horsetpwithme.teleport.minecart_hopper
+* horsetpwithme.teleport.minecart_mob_spawn
+* horsetpwithme.teleport.minecart_tnt
+* horsetpwithme.teleport.pig
+* horsetpwithme.teleport.strider
+* horsetpwithme.teleport.trader_llama
