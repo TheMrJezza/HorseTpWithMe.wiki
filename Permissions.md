@@ -5,9 +5,7 @@ Permission Node: `horsetpwithme.default`
 
 **Every player has access to this permission node by default.**
 
-The default permission grants players basic access to the plugin's features without any additional configuration. It is designed to work 'out of the box' and is suitable for a standard survival server. By granting the default permission, players will automatically have access to other logical permissions that connected with a 'vanilla' experience.
-
-The default permission grants access to the following permissions:
+The default permission grants players basic access to the plugin's features without any additional configuration. It is designed to work 'out of the box' and is suitable for a standard survival server. By granting the default permission, players will automatically have access to following permissions:
 * `horsetpwithme.teleport.vanilla`
 * `horsetpwithme.require_tamed`
 * `horsetpwithme.require_saddle`
