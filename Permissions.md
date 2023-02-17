@@ -1,7 +1,11 @@
 Permissions are an essential aspect of managing a server, allowing you to control which players have access to specific commands and features. As of MC version 1.19.3, HorseTpWithMe provides approximately 150 unique permission nodes available on a 'stock' server, which can seem overwhelming at first. This page aims to simplify the process of managing permissions by providing a comprehensive list of every permission node available, along with a description of what each one does. Whether you're a server owner, administrator, or developer, this guide will help you make informed decisions about which permissions to grant to your players.
 
 ## Being OP and using LuckPerms
-Please note that the LuckPerms permission plugin overrides normal Bukkit behavior by default, which can cause compatibility issues if it's not configured correctly. If you're having permission issues while being an OP and you're using LuckPerms, you may need to adjust the configuration to ensure that it works correctly. Specifically, you may need to set `apply-default-negated-permissions-before-wildcards` to `true` in the LuckPerms config. Alternatively, you can de-op to avoid these compatibility issues.
+Please note that the LuckPerms permission plugin overrides normal Bukkit behavior by default, which can cause compatibility issues if it's not configured correctly. If you're having permission issues while being an OP and you're using LuckPerms, you may need to adjust the configuration to ensure that it works correctly.
+
+Specifically, you may need to set `apply-default-negated-permissions-before-wildcards` to `true` in the LuckPerms config.
+
+Alternatively, you can de-op to avoid these compatibility issues.
 
 ## The default permission
 Permission Node: `horsetpwithme.default`
