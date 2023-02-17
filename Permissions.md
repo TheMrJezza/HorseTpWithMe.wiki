@@ -3,7 +3,7 @@ Permissions are an essential aspect of managing a server, allowing you to contro
 ## The default permission
 Permission Node: `horsetpwithme.default`
 
-Every player has access to this permission node by default. The default permission grants access to the following permissions:
+**Every player has access to this permission node by default.** The default permission grants access to the following permissions:
 * `horsetpwithme.teleport.vanilla`
 * `horsetpwithme.require_tamed`
 * `horsetpwithme.require_saddle`
