@@ -8,8 +8,6 @@ Specifically, you may need to set `apply-default-negated-permissions-before-wild
 ## The default permission
 Permission Node: `horsetpwithme.default`
 
-**Every player has access to this permission node by default.**
-
 The **default permission** grants players basic access to the plugin's features without any additional configuration. It is designed to work 'out of the box' and is suitable for a standard survival server. By granting the **default permission**, players will automatically have access to following permissions:
 * [[horsetpwithme.teleport.vanilla|Permissions#teleport-vanilla]]
 * [[horsetpwithme.require_tamed|Permissions#require-tamed]]
@@ -17,6 +15,9 @@ The **default permission** grants players basic access to the plugin's features 
 * [[horsetpwithme.require_adult|Permissions#require-adult]]
 * [[horsetpwithme.command.taptoggle|Permissions#tap-toggle]]
 * [[horsetpwithme.match_vehicle_teleports|Permissions#match-ride]]
+
+
+**Every player has access to this permission node by default.** We recommend removing the default permission from users before making other changes to their permissions. However, it is also possible to keep the default permission and add to it if you prefer.
 
 ## Teleport Vanilla
 Permission Node: `horsetpwithme.teleport.vanilla`
