@@ -57,3 +57,12 @@ For example, `horsetpwithme.teleport.pig` would allow players to teleport pigs. 
 For reference please see [[all entity-specific permissions for 1.19.3|Entity-Specific-Teleport-Permissions-Reference]] and [the current EntityTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) within the latest version of Spigot
 
 Make sure to only use lowercase characters in permission nodes.
+
+## Match Vehicle Teleports
+Permission Node: `horsetpwithme.match_vehicle_teleports`
+
+By default, HorseTpWithMe allows players to teleport both vehicles (e.g., boats, minecarts) and their passengers, as well as specific types of mobs that are considered safe to teleport (e.g., horses). However, starting from Minecraft 1.9, players are able to put a variety of mobs into boats and other vehicles, which has created some issues with teleportation.
+
+To address this problem, HorseTpWithMe includes a special permission node called `horsetpwithme.match_vehicle_teleports`. When this permission is enabled, any entity that cannot be teleported for any reason cannot be teleported as a passenger either. This includes entities that are not considered safe to teleport, as well as entities that do not meet specific requirements (such as having a saddle when the user has `horsetpwithme.require_saddle`).
+
+While this approach is not perfect, it provides a simple and effective way to prevent players from teleporting mobs that they are not supposed to be able to teleport. If you encounter issues with teleporting entities or passengers, you may want to consider enabling the `horsetpwithme.match_vehicle_teleports` permission.
