@@ -14,7 +14,7 @@ The **default permission** grants players basic access to the plugin's features 
 * [[horsetpwithme.require_saddle|Permissions#require-saddle]]
 * [[horsetpwithme.require_adult|Permissions#require-adult]]
 * [[horsetpwithme.command.taptoggle|Permissions#tap-toggle]]
-* [[horsetpwithme.match_vehicle_teleports|Permissions#match-ride]]
+* [[horsetpwithme.match_vehicle_teleports|Permissions#match-vehicle-teleports]]
 
 
 **Every player has access to this permission node by default.** We recommend removing the default permission from users before making other changes to their permissions. However, it is also possible to keep the default permission and add to it if you prefer.
