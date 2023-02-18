@@ -54,9 +54,7 @@ In addition to the wildcard permissions [[horsetpwithme.teleport.vanilla|Permiss
 
 For example, `horsetpwithme.teleport.pig` would allow players to teleport pigs. Any valid entity type can be used with this permission. The complete list of available permissions may vary.
 
-For reference please see [[all entity-specific permissions for 1.19.3|Entity-Specific-Teleport-Permissions-Reference]] and [the current EntityTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) within the latest version of Spigot
-
-Make sure to only use lowercase characters in permission nodes.
+For reference please see [[all entity-specific permissions for 1.19.3|Entity-Specific-Teleport-Permissions-Reference]] and [the current EntityTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) within the latest version of Spigot. It's important to make sure to only use lowercase characters in permission nodes.
 
 ## Match Vehicle Teleports
 Permission Node: `horsetpwithme.match_vehicle_teleports`
