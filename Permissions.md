@@ -56,3 +56,5 @@ For example, `horsetpwithme.teleport.pig` would allow players to teleport pigs. 
 
 [[For reference, here is every available entity-specific permission in 1.19.3|Entity-Specific-Teleport-Permissions-Reference]].  
 You may also refer to the [EntityType Enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for the latest available entity types.
+
+Make sure to only use lowercase characters in permission nodes.
